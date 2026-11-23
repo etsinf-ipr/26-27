@@ -3,19 +3,6 @@
 #include <time.h>
 #include "parking.h"
 
-struct hora{
-    int h;
-    int m;
-};
-typedef struct hora hora_t;
-
-struct vehiculo {
-    char matricula[8];
-    char tipo; // 'R' para residente, 'V' para visitante
-    hora_t entrada;
-};
-typedef struct vehiculo vehiculo_t;
-
 
 int main(void) {
     // Inicializar la semilla para que los aleatorios cambien en cada ejecución

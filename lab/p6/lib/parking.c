@@ -5,6 +5,7 @@
 
 #define MAX_COCHES 100
 
+// estructuras para almacenar las matrículas generadas
 static char matriculas_generadas[MAX_COCHES][8];
 static int num_matriculas_generadas = 0;
 
@@ -42,7 +43,7 @@ void genera_hora(int *h, int *m) {
 
 // Genera el tipo (R=residente, V=visitante) del vehiculo
 char genera_tipo() {
-    // 30% residentes (R), 70% visitantes
+    // 30% residentes (R), 70% visitantes (V)
     float prob = (float)rand() / RAND_MAX;
     return (prob < 0.3) ? 'R' : 'V';
 }
@@ -59,7 +60,7 @@ void obtener_matricula_salida(char mat_salida[]) {
     int idx = rand() % num_matriculas_generadas;
     strcpy(mat_salida, matriculas_generadas[idx]);
     
-    // Swap con la última y decrementar (eliminación O(1))
+    // Swap con la última y decrementar (eliminación en O(1))
     if(idx < num_matriculas_generadas - 1)
         strcpy(matriculas_generadas[idx], matriculas_generadas[num_matriculas_generadas - 1]);
     num_matriculas_generadas--;
