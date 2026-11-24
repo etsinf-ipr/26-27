@@ -4,6 +4,7 @@
 /*
     Funciones generadoras
 */
+
 /// @brief Genera una matrícula aleatoria
 /// Genera una matrícula al azar con 4 dígitos + 3 letras (sin vocales) 
 /// y la almacena en el array proporcionado. Ademñás, la guarda en un array
@@ -27,6 +28,7 @@ char genera_tipo(void);
 /*
     Función de simulación de salida
 */
+
 /// @brief Obtiene una matrícula de salida aleatoria
 /// Obtiene una matrícula de salida aleatoria de las generadas previamente.
 /// Si no hay matrículas generadas, devuelve una cadena vacía.
